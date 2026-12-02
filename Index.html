@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Malam Seindah Sinergi 2026</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, serif;
+      background: #100d29;
+      color: white;
+      text-align: center;
+    }
+    header {
+      padding: 65px 20px;
+      background: linear-gradient(135deg,#160d35,#64245d,#b18a43);
+    }
+    h1 {
+      font-size: clamp(34px,8vw,58px);
+      color: #f8dc9b;
+      margin-bottom: 12px;
+    }
+    header p { line-height: 1.8; }
+    .button {
+      display: inline-block;
+      padding: 13px 24px;
+      margin-top: 15px;
+      border-radius: 30px;
+      background: #e8c77c;
+      color: #27143c;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 40px 20px;
+      margin: 20px auto;
+      max-width: 800px;
+    }
+    .panel {
+      background: #29163d;
+      border: 1px solid #c6a35e;
+      border-radius: 18px;
+      padding: 25px;
+    }
+    .gold { color: #f3d58e; }
+    #countdown {
+      font-size: 25px;
+      color: #f3d58e;
+      font-weight: bold;
+      line-height: 1.8;
+    }
+    footer {
+      padding: 25px;
+      color: #e5c98c;
+      background: #09071a;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <p>PEJABAT PENDIDIKAN DAERAH TUARAN</p>
+  <h1>Malam Seindah Sinergi 2026</h1>
+  <p>Majlis Makan Malam dan Apresiasi</p>
+  <p>7 Disember 2026 | 6.30 Petang</p>
+  <p>Old Money – Timeless Elegance</p>
+  <a class="button" href="#maklumat">Terokai Majlis</a>
+</header>
+
+<section id="maklumat">
+  <div class="panel">
+    <h2 class="gold">Selamat Datang</h2>
+    <p>
+      Bersama-sama meraikan kecemerlangan,
+      menghargai sumbangan dan memperkukuh
+      sinergi warga pendidikan daerah Tuaran.
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2 class="gold">Detik Menuju Majlis</h2>
+  <div class="panel">
+    <div id="countdown">Mengira masa...</div>
+  </div>
+</section>
+
+<section>
+  <h2 class="gold">Jelajahi Majlis</h2>
+  <div class="panel">
+    <p>📖 Buku Program Digital</p>
+    <p>🏆 Senarai Penerima Anugerah</p>
+    <p>📅 Atur Cara Majlis</p>
+    <p>📸 Galeri Kenangan</p>
+  </div>
+</section>
+
+<footer>
+  <p>SEKTOR PEMBELAJARAN</p>
+  <p>PEJABAT PENDIDIKAN DAERAH TUARAN</p>
+  <p>© 2026</p>
+</footer>
+
+<script>
+  const target = new Date("2026-12-07T18:30:00+08:00").getTime();
+
+  function kiraDetik() {
+    const beza = target - Date.now();
+    const paparan = document.getElementById("countdown");
+
+    if (beza <= 0) {
+      paparan.innerHTML = "Majlis telah bermula!";
+      return;
+    }
+
+    const hari = Math.floor(beza / 86400000);
+    const jam = Math.floor((beza % 86400000) / 3600000);
+    const minit = Math.floor((beza % 3600000) / 60000);
+    const saat = Math.floor((beza % 60000) / 1000);
+
+    paparan.innerHTML =
+      ${hari} Hari | ${jam} Jam<br>${minit} Minit | ${saat} Saat;
+  }
+
+  kiraDetik();
+  setInterval(kiraDetik, 1000);
+</script>
+
+</body>
+</html>
