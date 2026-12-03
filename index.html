@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ms">
 <head>
@@ -6,7 +7,9 @@
   <title>Malam Seindah Sinergi 2026</title>
 
 <style>
-    * { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
 body {
   margin: 0;
@@ -33,17 +36,45 @@ section {
   max-width: none;
 }
 
-/* Setiap bahagian mempunyai warna latar tersendiri */
-#maklumat { background: #F8F5EF; }
-section:nth-of-type(2) { background: #EFE4CF; }
-section:nth-of-type(3) { background: #FFFCF7; }
-#atur-cara { background: #EAF0F5; }
-#ajk { background: #E9EFE8; }
-#galeri { background: #F3EBDD; }
+/* WARNA LATAR SETIAP BAHAGIAN */
+#maklumat {
+  background: #F8F5EF;
+}
 
-/* Tajuk bahagian jelas pada latar cerah; kandungan panel kekal gelap */
-section > h2 { color: #14263D; }
-section .panel { color: #F4EAD5; }
+#prakata {
+  background: #EFE8DA;
+}
+
+#countdown-section {
+  background: #EFE4CF;
+}
+
+#menu-section {
+  background: #FFFCF7;
+}
+
+#atur-cara {
+  background: #EAF0F5;
+}
+
+#ajk {
+  background: #E9EFE8;
+}
+
+#galeri {
+  background: #F3EBDD;
+}
+
+/* KONTRAS TAJUK PADA LATAR CERAH */
+section > h2,
+section > h2.gold {
+  color: #14263D;
+}
+
+/* PANEL GELAP */
+section .panel {
+  color: #F4EAD5;
+}
 
 .panel {
   background: linear-gradient(
@@ -67,11 +98,12 @@ footer {
   background: #041321;
   border-top: 1px solid #D6B56D;
 }
-
 </style>
 </head>
+
 <body>
 
+<!-- BANNER UTAMA -->
 <header style="
   padding: 12px;
   background: linear-gradient(135deg,#081b30,#c5a15b,#081b30);
@@ -93,6 +125,7 @@ footer {
   >
 </header>
 
+<!-- UCAPAN ALU-ALUAN -->
 <section id="maklumat">
   <div class="panel">
     <h2 class="gold">Selamat Datang</h2>
@@ -104,118 +137,248 @@ footer {
   </div>
 </section>
 
-<section>
+<!-- PRAKATA PENAUNG -->
+<section id="prakata">
+  <h2 style="color:#14263D; letter-spacing:2px;">
+    PRAKATA PENAUNG
+  </h2>
+
+  <div class="panel" style="
+    max-width:1050px;
+    margin:20px auto;
+    padding:30px;
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    gap:30px;
+    text-align:left;
+    background:linear-gradient(145deg,#102D43,#0B2134);
+    border:1px solid #D6B56D;
+    border-radius:18px;
+  ">
+
+    <div style="
+      flex:0 1 260px;
+      margin:0 auto;
+      text-align:center;
+    ">
+      <img
+        src="./penaung-awang-gold.png"
+        alt="Potret rasmi Penaung, Encik Awang Seman bin AG Tahir"
+        style="
+          display:block;
+          width:100%;
+          max-width:260px;
+          height:auto;
+          margin:0 auto;
+          border:2px solid #D6B56D;
+          border-radius:14px;
+          box-shadow:0 8px 22px rgba(0,0,0,0.35);
+        "
+      >
+
+      <h3 style="color:#E5C77F; margin:18px 0 5px;">
+        ENCIK AWANG SEMAN BIN AG TAHIR
+      </h3>
+
+      <p style="font-size:13px; margin:0; color:#F4EAD5;">
+        Pegawai Pendidikan Daerah Tuaran
+      </p>
+
+      <p style="font-size:12px; margin:5px 0 0; color:#D6B56D;">
+        Penaung Majlis
+      </p>
+    </div>
+
+    <div style="
+      flex:1 1 420px;
+      min-width:0;
+      color:#F4EAD5;
+      line-height:1.85;
+    ">
+
+      <p>
+        Assalamualaikum warahmatullahi wabarakatuh
+        dan salam sejahtera.
+      </p>
+
+      <p>
+        Setiap kejayaan bermula dengan usaha,
+        diperkukuh dengan kepercayaan dan
+        disempurnakan melalui kebersamaan.
+      </p>
+
+      <p>
+        <em>Malam Seindah SINERGI 2026</em> bukan sekadar
+        sebuah pertemuan, tetapi ruang untuk kita
+        menghargai insan di sebalik setiap kejayaan,
+        meraikan dedikasi dan mengukuhkan ikatan
+        sebagai satu keluarga besar pendidikan
+        daerah Tuaran.
+      </p>
+
+      <p>
+        Saya merakamkan setinggi-tinggi penghargaan
+        kepada seluruh warga PPD Tuaran atas segala
+        komitmen, pengorbanan dan sumbangan sepanjang
+        tahun ini. Setiap usaha yang dicurahkan
+        membawa makna dan menjadi sebahagian daripada
+        kejayaan bersama.
+      </p>
+
+      <p>
+        Marilah kita terus melangkah dengan semangat
+        yang sama, saling mempercayai, melengkapi
+        kekuatan dan menyatukan tekad demi
+        kecemerlangan pendidikan.
+      </p>
+
+      <p>
+        Semoga malam ini menjadi kenangan yang indah,
+        mengeratkan silaturahim dan menyemarakkan
+        semangat untuk terus berbakti.
+      </p>
+
+      <p style="
+        margin:25px 0 0;
+        padding:18px;
+        border-left:4px solid #D6B56D;
+        background:rgba(214,181,109,0.10);
+        color:#E5C77F;
+        font-size:19px;
+        font-style:italic;
+        line-height:1.6;
+      ">
+        “Kita bukan sekadar bekerja bersama, tetapi
+        menyatukan kekuatan, menghargai setiap insan
+        dan mencipta kejayaan bersama.”
+      </p>
+
+      <p style="margin-top:22px;">
+        Sekian, terima kasih.
+      </p>
+
+    </div>
+  </div>
+</section>
+
+<!-- COUNTDOWN -->
+<section id="countdown-section">
   <h2 class="gold">Detik Menuju Majlis</h2>
+
   <div class="panel">
     <div id="countdown">Mengira masa...</div>
   </div>
 </section>
 
-<section>
+<!-- MENU UTAMA -->
+<section id="menu-section">
   <h2 class="gold">Jelajahi Majlis</h2>
+
   <div class="panel">
 
-<div style="
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:20px;
-  padding:15px;
-">
-
-  <a href="#atur-cara" style="
-    display:block;
-    text-decoration:none;
-    color:#F4EAD5;
-    background:linear-gradient(145deg,#183B52,#091D30);
-    border:1px solid #D6B56D;
-    border-radius:16px;
-    padding:30px 15px;
-    text-align:center;
-    box-shadow:0 8px 20px rgba(0,0,0,0.3);
-  ">
-    <div style="font-size:38px;">📅</div>
     <div style="
-      font-family:Georgia,serif;
-      font-size:19px;
-      font-weight:bold;
-      color:#E5C77F;
-      margin:12px 0;
-    ">ATUR CARA MAJLIS</div>
-    <div style="font-size:13px;">
-      Lihat perjalanan majlis
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:20px;
+      padding:15px;
+    ">
+
+      <a href="#atur-cara" style="
+        display:block;
+        text-decoration:none;
+        color:#F4EAD5;
+        background:linear-gradient(145deg,#183B52,#091D30);
+        border:1px solid #D6B56D;
+        border-radius:16px;
+        padding:30px 15px;
+        text-align:center;
+        box-shadow:0 8px 20px rgba(0,0,0,0.3);
+      ">
+        <div style="font-size:38px;">📅</div>
+        <div style="
+          font-family:Georgia,serif;
+          font-size:19px;
+          font-weight:bold;
+          color:#E5C77F;
+          margin:12px 0;
+        ">ATUR CARA MAJLIS</div>
+        <div style="font-size:13px;">
+          Lihat perjalanan majlis
+        </div>
+        <div style="
+          color:#D6B56D;
+          margin-top:18px;
+          letter-spacing:2px;
+          font-size:12px;
+        ">TEROKAI →</div>
+      </a>
+
+      <a href="#ajk" style="
+        display:block;
+        text-decoration:none;
+        color:#F4EAD5;
+        background:linear-gradient(145deg,#183B52,#091D30);
+        border:1px solid #D6B56D;
+        border-radius:16px;
+        padding:30px 15px;
+        text-align:center;
+        box-shadow:0 8px 20px rgba(0,0,0,0.3);
+      ">
+        <div style="font-size:38px;">🤝</div>
+        <div style="
+          font-family:Georgia,serif;
+          font-size:19px;
+          font-weight:bold;
+          color:#E5C77F;
+          margin:12px 0;
+        ">SENARAI AJK</div>
+        <div style="font-size:13px;">
+          Kenali jawatankuasa majlis
+        </div>
+        <div style="
+          color:#D6B56D;
+          margin-top:18px;
+          letter-spacing:2px;
+          font-size:12px;
+        ">TEROKAI →</div>
+      </a>
+
+      <a href="#galeri" style="
+        display:block;
+        text-decoration:none;
+        color:#F4EAD5;
+        background:linear-gradient(145deg,#183B52,#091D30);
+        border:1px solid #D6B56D;
+        border-radius:16px;
+        padding:30px 15px;
+        text-align:center;
+        box-shadow:0 8px 20px rgba(0,0,0,0.3);
+      ">
+        <div style="font-size:38px;">📸</div>
+        <div style="
+          font-family:Georgia,serif;
+          font-size:19px;
+          font-weight:bold;
+          color:#E5C77F;
+          margin:12px 0;
+        ">GALERI KENANGAN</div>
+        <div style="font-size:13px;">
+          Terokai koleksi foto majlis
+        </div>
+        <div style="
+          color:#D6B56D;
+          margin-top:18px;
+          letter-spacing:2px;
+          font-size:12px;
+        ">TEROKAI →</div>
+      </a>
+
     </div>
-    <div style="
-      color:#D6B56D;
-      margin-top:18px;
-      letter-spacing:2px;
-      font-size:12px;
-    ">TEROKAI →</div>
-  </a>
-
-  <a href="#ajk" style="
-    display:block;
-    text-decoration:none;
-    color:#F4EAD5;
-    background:linear-gradient(145deg,#183B52,#091D30);
-    border:1px solid #D6B56D;
-    border-radius:16px;
-    padding:30px 15px;
-    text-align:center;
-    box-shadow:0 8px 20px rgba(0,0,0,0.3);
-  ">
-    <div style="font-size:38px;">🤝</div>
-    <div style="
-      font-family:Georgia,serif;
-      font-size:19px;
-      font-weight:bold;
-      color:#E5C77F;
-      margin:12px 0;
-    ">SENARAI AJK</div>
-    <div style="font-size:13px;">
-      Kenali jawatankuasa majlis
-    </div>
-    <div style="
-      color:#D6B56D;
-      margin-top:18px;
-      letter-spacing:2px;
-      font-size:12px;
-    ">TEROKAI →</div>
-  </a>
-
-  <a href="#galeri" style="
-    display:block;
-    text-decoration:none;
-    color:#F4EAD5;
-    background:linear-gradient(145deg,#183B52,#091D30);
-    border:1px solid #D6B56D;
-    border-radius:16px;
-    padding:30px 15px;
-    text-align:center;
-    box-shadow:0 8px 20px rgba(0,0,0,0.3);
-  ">
-    <div style="font-size:38px;">📸</div>
-    <div style="
-      font-family:Georgia,serif;
-      font-size:19px;
-      font-weight:bold;
-      color:#E5C77F;
-      margin:12px 0;
-    ">GALERI KENANGAN</div>
-    <div style="font-size:13px;">
-      Terokai koleksi foto majlis
-    </div>
-    <div style="
-      color:#D6B56D;
-      margin-top:18px;
-      letter-spacing:2px;
-      font-size:12px;
-    ">TEROKAI →</div>
-  </a>
-
-</div>
-
+  </div>
 </section>
 
+<!-- ATUR CARA MAJLIS -->
 <section id="atur-cara">
   <h2 class="gold">Atur Cara Majlis</h2>
 
@@ -279,8 +442,11 @@ footer {
 
     <div style="padding:14px 5px;border-bottom:1px solid #D6B56D;">
       <strong style="color:#D6B56D;">8.15 malam</strong>
-      <p>Segmen Sejambak Budi, Seharum Kenangan:
-      montaj khas, ucapan wakil, penyampaian cenderamata dan fotografi</p>
+      <p>
+        Segmen Sejambak Budi, Seharum Kenangan:
+        montaj khas, ucapan wakil, penyampaian
+        cenderamata dan fotografi
+      </p>
     </div>
 
     <div style="
@@ -337,8 +503,10 @@ footer {
   </div>
 </section>
 
+<!-- SENARAI AJK -->
 <section id="ajk">
   <h2 class="gold">Senarai Jawatankuasa Majlis</h2>
+
   <div class="panel" style="
     max-width:950px;
     margin:20px auto;
@@ -348,9 +516,11 @@ footer {
     border:1px solid #D6B56D;
     border-radius:18px;
   ">
+
     <p style="text-align:center; margin-top:0; color:#E5C77F;">
       MALAM SEINDAH SINERGI 2026
     </p>
+
     <p style="text-align:center; font-size:13px; margin-bottom:25px;">
       Penghargaan dan terima kasih kepada semua warga yang menjayakan majlis.
     </p>
@@ -363,18 +533,27 @@ footer {
         font-size:14px;
         line-height:1.55;
       ">
+
         <thead>
           <tr style="background:#24483F; color:#F4EAD5;">
-            <th style="padding:12px; border:1px solid #D6B56D; text-align:left;">Jawatankuasa</th>
-            <th style="padding:12px; border:1px solid #D6B56D; text-align:left;">Nama / Bidang tugas</th>
+            <th style="padding:12px; border:1px solid #D6B56D; text-align:left;">
+              Jawatankuasa
+            </th>
+            <th style="padding:12px; border:1px solid #D6B56D; text-align:left;">
+              Nama / Bidang tugas
+            </th>
           </tr>
         </thead>
+
         <tbody>
+
           <tr>
             <td style="padding:11px; border:1px solid #D6B56D;">Penaung</td>
             <td style="padding:11px; border:1px solid #D6B56D;">
               Encik Awang Seman bin AG Tahir<br>
-              <span style="color:#D6B56D;">Pegawai Pendidikan Daerah Tuaran</span>
+              <span style="color:#D6B56D;">
+                Pegawai Pendidikan Daerah Tuaran
+              </span>
             </td>
           </tr>
 
@@ -559,12 +738,19 @@ footer {
       </table>
     </div>
 
-    <p style="color:#D6B56D; font-size:12px; text-align:center; margin:22px 0 0;">
+    <p style="
+      color:#D6B56D;
+      font-size:12px;
+      text-align:center;
+      margin:22px 0 0;
+    ">
       Senarai ini disusun berdasarkan maklumat AJK yang dikongsikan.
     </p>
+
   </div>
 </section>
 
+<!-- GALERI KENANGAN -->
 <section id="galeri">
   <h2 class="gold">Galeri Kenangan</h2>
 
@@ -624,12 +810,14 @@ footer {
   </div>
 </section>
 
+<!-- FOOTER -->
 <footer>
   <p>KELAB STAF</p>
   <p>PEJABAT PENDIDIKAN DAERAH TUARAN</p>
   <p>© 2026</p>
 </footer>
 
+<!-- COUNTDOWN SCRIPT -->
 <script>
 const tarikhMajlis = new Date(
   "2026-12-07T18:30:00+08:00"
@@ -667,6 +855,7 @@ function kiraDetik() {
         font-size:clamp(22px,5vw,36px);
         font-weight:bold;
       ">${String(nilai).padStart(2,"0")}</div>
+
       <div style="
         font-size:10px;
         letter-spacing:2px;
