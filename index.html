@@ -115,30 +115,58 @@ footer {
   <p>© 2026</p>
 </footer>
 
-<script>
-  const target = new Date("2026-12-07T18:30:00+08:00").getTime();
 
-  function kiraDetik() {
-    const beza = target - Date.now();
-    const paparan = document.getElementById("countdown");
+const tarikhMajlis = new Date(
+  "2026-12-07T18:30:00+08:00"
+).getTime();
 
-    if (beza <= 0) {
-      paparan.innerHTML = "Majlis telah bermula!";
-      return;
-    }
+function kiraDetik() {
+  const sekarang = Date.now();
+  const beza = tarikhMajlis - sekarang;
+  const paparan = document.getElementById("countdown");
 
-    const hari = Math.floor(beza / 86400000);
-    const jam = Math.floor((beza % 86400000) / 3600000);
-    const minit = Math.floor((beza % 3600000) / 60000);
-    const saat = Math.floor((beza % 60000) / 1000);
-
-    paparan.innerHTML =
-      ${hari} Hari | ${jam} Jam<br>${minit} Minit | ${saat} Saat;
+  if (beza <= 0) {
+    paparan.innerHTML = "MAJLIS TELAH BERMULA!";
+    return;
   }
 
-  kiraDetik();
-  setInterval(kiraDetik, 1000);
-</script>
+  const hari = Math.floor(beza / 86400000);
+  const jam = Math.floor((beza % 86400000) / 3600000);
+  const minit = Math.floor((beza % 3600000) / 60000);
+  const saat = Math.floor((beza % 60000) / 1000);
+
+  const nombor = [hari, jam, minit, saat];
+  const label = ["HARI", "JAM", "MINIT", "SAAT"];
+
+  paparan.innerHTML = nombor.map((nilai, i) => `
+    <div style="
+      flex:1;
+      min-width:65px;
+      background:#f3e4c2;
+      color:#17263a;
+      padding:15px 5px;
+      border-radius:10px;
+      border:1px solid #c5a15b;
+    ">
+      <div style="
+        font-size:clamp(22px,5vw,36px);
+        font-weight:bold;
+      ">${String(nilai).padStart(2,"0")}</div>
+      <div style="
+        font-size:10px;
+        letter-spacing:2px;
+        margin-top:5px;
+      ">${label[i]}</div>
+    </div>
+  `).join("");
+  
+  paparan.style.display = "flex";
+  paparan.style.gap = "8px";
+  paparan.style.justifyContent = "center";
+}
+ 
+kiraDetik();
+setInterval(kiraDetik, 1000);
 
 </body>
 </html>
